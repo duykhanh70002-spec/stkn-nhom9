@@ -1,4 +1,4 @@
-import{r as E}from"./icons-DCGyHjtu.js";var o={exports:{}},i={};/**
+import{r as E}from"./icons-dcgyhjtu.js";var o={exports:{}},i={};/**
  * @license React
  * react-dom.production.js
  *
